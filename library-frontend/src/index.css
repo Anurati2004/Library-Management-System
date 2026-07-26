@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-parchment text-ink font-body;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+/* Reusable input style shared by all forms */
+.form-input {
+  @apply w-full rounded-md border border-ink50 bg-paper px-3 py-2 text-sm text-ink
+         placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-brass/60 focus:border-brass;
+}
+
+.form-label {
+  @apply mb-1 block text-sm font-medium text-ink/80;
+}
+
+.form-error {
+  @apply mt-1 text-xs text-rust;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-ink px-4 py-2 text-sm font-medium text-paper
+         shadow-card transition hover:bg-ink-light disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-md border border-ink50 bg-paper px-4 py-2 text-sm font-medium text-ink
+         transition hover:bg-parchment disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-danger {
+  @apply inline-flex items-center justify-center rounded-md bg-rust px-3 py-1.5 text-xs font-medium text-paper
+         transition hover:bg-rust/90 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.card {
+  @apply rounded-lg border border-ink50 bg-paper shadow-card;
+}
